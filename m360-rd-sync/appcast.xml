@@ -3,6 +3,16 @@
     <channel>
         <title>M360 RD Sync</title>
         <item>
+            <title>0.2.6</title>
+            <pubDate>Mon, 19 Oct 2026 16:42:28 -0400</pubDate>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://519tech.github.io/m360-rd-sync/M360RDSync-0.2.6-arm64.dmg" length="6677427" type="application/octet-stream" sparkle:edSignature="hDH/qDpAaOSp0hVZqT4hpUXcMTeue8oB5Kw8Ri0uV386QD2C5fpsHUohpH+l1QRy94zSlMuA1W5w93T/S5g9Bw==" />
+            <description>&lt;ul&gt;&lt;li&gt;Print the selected wholesale batch directly to your saved label printer.&lt;/li&gt;&lt;li&gt;Choose the number of copies in one dialog, defaulting to 1 each time.&lt;/li&gt;&lt;li&gt;Reprint labels without extra confirmations.&lt;/li&gt;&lt;li&gt;Remove sample inventory from the normal Wholesale Labels screen.&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>0.2.5</title>
             <pubDate>Mon, 19 Oct 2026 15:54:02 -0400</pubDate>
             <sparkle:version>32</sparkle:version>
