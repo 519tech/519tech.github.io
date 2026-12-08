@@ -3,6 +3,16 @@
     <channel>
         <title>M360 RD Sync</title>
         <item>
+            <title>0.3.1</title>
+            <pubDate>Tue, 08 Dec 2026 14:50:35 -0500</pubDate>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://519tech.github.io/m360-rd-sync/M360RDSync-0.3.1-arm64.dmg" length="6962780" type="application/octet-stream" sparkle:edSignature="P+jl4zvLzlQb36Xbtp/kYzOASokbCBnuAg1ThtcSu8qc4Y6/YPRKEnkXZRpZo2h3ryMBpLwl3JzROA9QQp9JDw==" />
+            <description>&lt;ul&gt;&lt;li&gt;Wholesale now matches phones stored as their own RepairDesk products by reading product IMEIs from the RepairDesk inventory summary report.&lt;/li&gt;&lt;li&gt;Your RepairDesk API token needs Reports → View in addition to Inventory → View; without it, sync stops with a message naming the missing permission.&lt;/li&gt;&lt;/ul&gt;</description>
+        </item>
+        <item>
             <title>0.3.0</title>
             <pubDate>Sun, 06 Dec 2026 09:32:49 -0500</pubDate>
             <sparkle:version>34</sparkle:version>
